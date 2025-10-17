@@ -1,0 +1,94 @@
+body {
+  background-image: url('v.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+.cover-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.cover-section {
+  background-image: url('cover.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 60vh; 
+}
+
+.headings{
+	margin: 0 auto;
+	text-align: center;
+}
+p{
+	text-align: center;
+}
+h2{
+	margin: 60px auto;
+}
+.nav {
+  position: relative;
+  padding: 20px;
+  text-align: right;
+}
+
+.menu-toggle {
+  font-size: 30px;
+  cursor: pointer;
+  display: inline-block;
+  color: #ffffff;
+  font-weight: 50px;
+}
+
+.menu {
+  list-style: none;
+  margin: 10px 0 0;
+  display: none;
+  text-align: right;
+}
+
+.menu.active {
+  display: block;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+a{
+	text-decoration: none;
+	color: #ffffff;
+}
+.logo {
+  max-width: 100%;
+  height: auto;
+}
+.content-section {
+  padding: 20px;
+}
+
+.section-heading {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.table-container {
+  overflow-x: auto; 
+  margin-left: 10px; 
+}
+
+.responsive-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; 
+}
+
+.responsive-table th,
+.responsive-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
